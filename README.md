@@ -1,3 +1,28 @@
+## 2026.12.12最新进度：Final Baseline W0—W4验证实验
+
+已完成W0—W4的Baseline验证阶段：
+
+- 直接沿用9组期中验证结果，不重复训练W0/W1或重新进行期中调参。
+- 新增6组训练：Ridge和XGBoost分别使用W2、W3、W4。
+- 使用统一的8,171个训练样本和6,516个验证样本。
+- 主对照采用固定alpha=1的Ridge及期中固定配置的XGBoost。
+- W5尚未确定，等待MLP W0—W4结果后按小组规则选择。
+- 本阶段未评估测试集。
+
+### 文件入口
+
+| 内容 | 链接 |
+|---|---|
+| Final Baseline说明 | [使用说明](baseline/README_final_w0_w4.md) |
+| 已运行Notebook | [查看Notebook](baseline/final_baseline_w0_w4.ipynb) |
+| 实验脚本 | [查看代码](baseline/final_w0_w4.py) |
+| 验证指标与改善率 | [查看比较表](baseline/final_results_w0_w4_local/weather_comparison_val.csv) |
+| 全部验证结果 | [结果文件夹](baseline/final_results_w0_w4_local/) |
+
+以下原有内容主要记录期中阶段。Final Baseline的运行方法和结果位置以上述说明为准。
+
+---
+
 ## Quick Start
 
 ### 1. 环境准备
