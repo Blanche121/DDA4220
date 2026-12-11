@@ -5,7 +5,7 @@
 本阶段只新增 Ridge / XGBoost 的 W2、W3、W4，共六个固定配置模型。
 全部九组期中验证结果直接读取，不训练 W0/W1、不重复旧 Ridge 调参。
 不选择 W5，不训练 MLP，不评价测试集。生成数据表中的 W5 占位行不代表 W5 实验。
-旧 `baseline/results/` 保持不变，新增结果单独保存在 `baseline/final_results_w0_w4/`。
+旧 `baseline/results/` 保持不变，本次本地运行结果保存在 `baseline/final_results_w0_w4_local/`，并已上传至仓库。
 
 ## 已核实的仓库版本
 
@@ -31,7 +31,7 @@ Python环境需要 pandas、numpy、scikit-learn、xgboost、joblib；本脚本�
 在项目根目录运行：
 
 ```bash
-python baseline/final_w0_w4.py
+python baseline/final_w0_w4.py --output-dir baseline/final_results_w0_w4_local
 ```
 
 或者打开 `baseline/final_baseline_w0_w4.ipynb`，按单元顺序运行。
@@ -68,6 +68,10 @@ python baseline/final_w0_w4.py --output-dir baseline/final_results_w0_w4_local
 | `train_timestamps.csv` | 使用的训练小时 |
 | `experiment_config.json` | 特征、参数、版本、源文件哈希、运行事件 |
 | `models/*.joblib` | 仅六个新增模型及各自缓存指纹 |
+
+模型文件 `models/*.joblib` 仅保存在本地，未上传至GitHub；重新运行脚本时会生成。
+
+当前上传的Notebook最后一格仅用于显示表格，不会再次导出CSV。仓库中的CSV来自此前已经完成的导出；如需重新生成结果文件，请运行上述Python脚本。
 
 后续将MLP W0—W4结果按sample_id对齐后，再按小组规则确定W5。
 本仓库未找到期中Ridge/XGBoost模型权重：旧验证结果可直接沿用，未来测试预测若本地也无权重，
