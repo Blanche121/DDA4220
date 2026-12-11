@@ -1,0 +1,12 @@
+{
+  "selected_groups": [],
+  "rule": "MLP seed-averaged validation MAE; select Wk if MAE(Wk) < MAE(W0) by more than max(0.5% of W0 MAE, 1 std of W0), and 2/3 seeds agree; result: no group improved over W0, so W5 = W0",
+  "W0_MAE_mean": 31.8385,
+  "threshold": 0.5076,
+  "gains_vs_W0": {
+    "W1": -1.1471,
+    "W2": -1.2695,
+    "W3": -0.3946,
+    "W4": -0.7929
+  }
+}

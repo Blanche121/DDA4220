@@ -1,6 +1,13 @@
 {
   "forecast_timing": "Predict hour t after hour t-1 is observed",
-  "sample_policy": "Complete target and all W1 features",
+  "data_source": "data/processed/mlp_features.parquet",
+  "groups_run": [
+    "W0",
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ],
   "n_train": 8171,
   "n_val": 6516,
   "features": {
@@ -39,6 +46,60 @@
       "weathersit_2_lag1",
       "weathersit_3_lag1",
       "weathersit_4_lag1"
+    ],
+    "W2": [
+      "hr_sin",
+      "hr_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "workingday",
+      "mnth_sin",
+      "mnth_cos",
+      "cnt_lag1",
+      "cnt_lag2",
+      "cnt_lag3",
+      "cnt_lag24",
+      "cnt_lag168",
+      "temp_lag2",
+      "atemp_lag2",
+      "hum_lag2",
+      "windspeed_lag2",
+      "weathersit_1_lag2",
+      "weathersit_2_lag2",
+      "weathersit_3_lag2",
+      "weathersit_4_lag2"
+    ],
+    "W3": [
+      "hr_sin",
+      "hr_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "workingday",
+      "mnth_sin",
+      "mnth_cos",
+      "cnt_lag1",
+      "cnt_lag2",
+      "cnt_lag3",
+      "cnt_lag24",
+      "cnt_lag168",
+      "is_heavy_rain_lag1",
+      "is_extreme_heat_lag1",
+      "is_high_wind_lag1"
+    ],
+    "W4": [
+      "hr_sin",
+      "hr_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "workingday",
+      "mnth_sin",
+      "mnth_cos",
+      "cnt_lag1",
+      "cnt_lag2",
+      "cnt_lag3",
+      "cnt_lag24",
+      "cnt_lag168",
+      "adverse_weather_hours_3h"
     ]
   },
   "model": {
@@ -66,17 +127,31 @@
     7,
     2024
   ],
-  "seed_averaging": "每个实验跑多个种子，报告各种子指标与均值±标准差；预测表含平均预测",
   "best_epoch": {
-    "MLP_W0": {
+    "W0": {
       "42": 291,
       "7": 299,
       "2024": 299
     },
-    "MLP_W1": {
+    "W1": {
       "42": 231,
       "7": 215,
       "2024": 270
+    },
+    "W2": {
+      "42": 217,
+      "7": 287,
+      "2024": 282
+    },
+    "W3": {
+      "42": 295,
+      "7": 298,
+      "2024": 263
+    },
+    "W4": {
+      "42": 269,
+      "7": 179,
+      "2024": 283
     }
   },
   "preprocessing": "StandardScaler fitted on train only",
