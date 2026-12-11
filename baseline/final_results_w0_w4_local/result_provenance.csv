@@ -1,0 +1,16 @@
+experiment,origin,role
+Persistence,reused_midterm,main
+Daily_naive,reused_midterm,main
+Weekly_naive,reused_midterm,main
+Ridge_W0_alpha1,reused_midterm,main
+Ridge_W1_alpha1,reused_midterm,main
+Ridge_W0_selected,reused_midterm,supplementary_selected_ridge
+Ridge_W1_selected,reused_midterm,supplementary_selected_ridge
+XGBoost_W0,reused_midterm,main
+XGBoost_W1,reused_midterm,main
+Ridge_W2_alpha1,new_final_W2_W4,main
+XGBoost_W2,new_final_W2_W4,main
+Ridge_W3_alpha1,new_final_W2_W4,main
+XGBoost_W3,new_final_W2_W4,main
+Ridge_W4_alpha1,new_final_W2_W4,main
+XGBoost_W4,new_final_W2_W4,main
